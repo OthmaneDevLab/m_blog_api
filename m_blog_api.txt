@@ -1,0 +1,9 @@
+m_blog_api
+php artisan make:model Post -mc
+php artisan make:model Comment -mc
+php artisan make:model Like -mc
+php artisan migrate
+composer require laravel/sanctum
+php artisan vendor:publish --provider="Laravel\Sanctum\SanctumServiceProvider"
+php artisan make:resource PostResource
+php artisan make:resource CommentResource
